@@ -1,252 +1,259 @@
 proxies:
-- name: '@KAFING_2'
-  obfs: salamander
-  obfs-password: '@JavidnamanIran-Javid-SHAH-KingRezaPahlavi'
-  password: b4bd0613-ff7c-4f2f-954d-185915e6ddad
-  port: 35000
-  server: 181.214.99.162
+- name: 🇩🇪12@exclavevpn
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.83.219
   skip-cert-verify: true
-  sni: api.kermanshahi.org
+  sni: www.godotengine.org
   tls: false
   type: hysteria2
-- name: 🇩🇪202167 | ⚡️Telegram = t.me/S...
-  password: 23c82941-70f4-4381-90db-bd28e9a902e9
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  network: grpc
   port: 443
-  server: 179.254.127.159
-  sni: steel7.hadsvpn.com
-  tls: false
-  type: hysteria2
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
-  network: ws
-  port: 443
-  server: 146.75.57.238
-  servername: cdn.akamai.steamstatic.com
+  server: 179.254.166.3
+  servername: graphregion.cleanfoodshop.org
   tls: true
   type: vless
-  uuid: 5ec50dc8-fba8-42ad-b427-e51193bc5c2a
+  uuid: 1c8a8bf6-f6a6-40a4-a573-4db5010b2bd2
+- alpn:
+  - http/1.1
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  network: ws
+  port: 443
+  server: 18.173.205.64
+  servername: d2xs59pu74epaq.cloudfront.net
+  tls: true
+  type: vless
+  uuid: 656823aa-f266-4698-b462-1c7d68076d14
   ws-opts:
     headers:
-      Host: looaloooibamoooijji.global.ssl.fastly.net.
+      Host: d2xs59pu74epaq.cloudfront.net
+    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//fp=chrome
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  network: grpc
+  port: 443
+  server: 179.254.166.7
+  servername: slotsecondary.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  network: grpc
+  port: 443
+  server: 179.254.166.6
+  servername: voucherportal.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: true
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- client-fingerprint: chrome
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  network: ws
+  port: 2096
+  server: 104.18.40.114
+  servername: iok990.pages.dev
+  tls: true
+  type: vless
+  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
+  ws-opts:
+    headers:
+      Host: iok990.pages.dev
     path: /
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  network: ws
-  port: 8443
-  server: de4.pad-sservice.lat
-  servername: de4.pad-sservice.lat
-  tls: true
-  type: vless
-  uuid: 2b0e5676-fb62-4bf0-9607-6e7818421e8e
-  ws-opts:
-    headers:
-      Host: de4.pad-service.com
-    path: /D14E
-- client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  network: ws
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #12'
   port: 443
-  server: de5.pad-sservice.lat
-  servername: de5.pad-sservice.lat
+  server: 216.106.187.170
+  servername: kuruish.org
   tls: true
   type: vless
-  uuid: 2b0e5676-fb62-4bf0-9607-6e7818421e8e
-  ws-opts:
-    headers:
-      Host: de5.pad-service.com
-    path: /DE5W
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #11'
-  port: 2112
-  server: 157.90.175.178
-  tls: false
-  type: vless
-  uuid: 36c3dcc2-17b6-4478-b8a7-3978e6d5afe9
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+- cipher: 2022-blake3-chacha20-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1622...
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  port: 443
+  server: 34.241.13.130
+  type: ss
 - cipher: aes-256-gcm
   name: 🇩🇪[www.v2nodes.com] ss-DE-1602...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.176.204.18
   type: ss
-- alpn:
-  - h2
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_1|2.1MB/s
-  network: tcp
-  port: 2083
-  server: req.apptrendv.com
-  servername: email.apptrendv.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: 7cc18adc-1ef0-42c9-8e7b-722d7622c7dd
-  xudp: true
-- alpn:
-  - h3
-  - h2
-  - http/1.1
-  client-fingerprint: random
-  encryption: none
-  name: '🇩🇪 德国 | DEU #1'
-  network: xhttp
+- cipher: chacha20-ietf-poly1305
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  port: 8388
+  server: 57.129.113.16
+  type: ss
+- cipher: aes-256-gcm
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
+  password: RexnBgU7EV5ADxG
+  port: 7001
+  server: 213.202.208.199
+  type: ss
+- name: 🇩🇪[www.v2nodes.com] trojan-DE-...
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  port: 20003
+  server: sclass-c2.catcat321.com
+  sni: hk.catxstar.com
+  type: trojan
+- name: US_speednode_0027
   port: 443
-  server: f1.greewebservices.ir
-  servername: default.ssl.fastly.net
+  server: 172.64.69.89
+  skip-cert-verify: true
   tls: true
-  type: vless
+  type: http
   udp: true
-  uuid: a7e9fc98-25a2-4801-961c-7a6ed9d69328
-  xhttp-opts:
-    host: Cheerfully-frozen-mongoose-beryl.global.ssl.fastly.net
-    mode: auto
-    path: /
-  xudp: true
-- alpn:
-  - http/1.1
-  client-fingerprint: chrome
-  encryption: none
-  name: 🇩🇪DE_3|3.3MB/s
+- name: 🇩🇪DE_2|1.5MB/s
+  port: 443
+  server: 172.64.68.89
+  skip-cert-verify: true
+  tls: true
+  type: http
+- auth: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #2'
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  port: 443
+  server: 188.225.39.176
+  skip-cert-verify: true
+  sni: www.godotengine.org
+  tls: false
+  type: hysteria2
+  udp: true
+- name: '🇩🇪 德国 | DEU #4'
   network: ws
-  port: 443
-  server: 148-253-210-191.sslip.io
-  servername: 148-253-210-191.sslip.io
-  tls: true
+  port: 80
+  server: aisplay.ais.co.th
+  tls: false
   type: vless
   udp: true
-  uuid: 53f03acd-fec1-6685-fc8f-03baf9550cb8
+  uuid: c8c991f5-78b3-4224-918c-3b973fc1b42a
   ws-opts:
     headers:
-      Host: 148-253-210-191.sslip.io
-      User-Agent: Mozilla/5.0 (Windows; U; Windows NT 6.1; en-US) AppleWebKit/534.17
-        (KHTML, like Gecko) Chrome/10.0.649.0 Safari/534.17
-    path: /test-ws
-  xudp: true
-- name: 🇩🇪DE_4|2.9MB/s|R002-260618
-  password: None
-  port: 443
-  server: 149.36.50.129
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: DK_speednode_0005
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇪DE_6|4.1MB/s
-  password: None
-  port: 9443
-  server: 87.249.132.97
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_7|3.0MB/s
-  password: None
-  port: 9443
-  server: 213.177.229.161
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_8|2.0MB/s
-  password: None
-  port: 443
-  server: 152.233.20.206
-  skip-cert-verify: true
-  tls: true
-  type: http
-- name: 🇩🇪DE_9|2.6MB/s
-  port: 443
-  server: 149.36.50.157
-  skip-cert-verify: true
-  tls: true
-  type: http
-- client-fingerprint: chrome
-  name: 🇩🇪DE_10|4.0MB/s
-  network: tcp
-  password: happybirthdaydaniel
-  port: 25267
-  server: de-bots4.h1cloud.net
-  skip-cert-verify: true
-  sni: de-bots4.h1cloud.net
-  type: trojan
-  udp: true
-- client-fingerprint: firefox
-  encryption: none
+      Host: d18hybc8il36ui.cloudfront.net
+    path: /zaya
+- alpn:
+  - http/1.1
+  client-fingerprint: firefox
   name: '🇩🇪 德国 | DEU #5'
   network: ws
   port: 443
-  server: 155.212.240.10
-  servername: n.bitpulse.me
+  server: mintleaf.moltex.click
+  servername: mintleaf.moltex.click
   tls: true
   type: vless
   udp: true
-  uuid: f27b6f65-6e59-4f89-b929-afa397ca587f
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
   ws-opts:
     headers:
-      Host: n.bitpulse.me
-    path: /019bcbad-3813-7cce-8786-3ac0e418f128?ed=2560
-  xudp: true
-- name: 🇩🇪DE_12|1.1MB/s
-  port: 443
-  server: 193.233.75.115
-  skip-cert-verify: true
-  tls: true
-  type: http
-- alpn:
-  - ''
-  alterId: 0
-  cipher: auto
-  name: '🇩🇪 德国 | DEU #3'
-  network: ws
-  port: 80
-  server: bmi2.kolman.com.de
-  skip-cert-verify: true
-  tls: false
-  type: vmess
-  udp: true
-  uuid: 2da85937-93d9-4509-8491-63b1921cf447
-  ws-opts:
-    headers:
-      Host: zeo6-lylp.uti.realoslo-norg.maniyadg7shard.ir
-    path: /f9bGbG7ZNy5L0tzXKZNxSX4q
-- name: '🇩🇪 德国 | DEU #4'
-  password: happybirthdaydaniel
-  port: 25267
-  server: de-bots4.h1cloud.net
-  skip-cert-verify: true
-  sni: t.me/FuckTheWall
-  type: trojan
-  udp: true
-- client-fingerprint: chrome
+      Host: mintleaf.moltex.click
+    path: /api/de4/stream
+- client-fingerprint: firefox
+  encryption: mlkem768x25519plus.native.0rtt.i3nEdZDcjYKq3qFFKcdWpamvo17YRV_kqDodhC6j6lw
   name: '🇩🇪 德国 | DEU #6'
-  network: xhttp
+  network: ws
   port: 443
-  server: 823bcb90.con.fernarchive.online
-  servername: 823bcb90.con.fernarchive.online
+  server: www.yearn.studio
+  servername: www.yearn.studio
   tls: true
   type: vless
   udp: true
-  uuid: abca037b-bee5-41cc-a888-0668e4c66176
-  xhttp-opts:
-    host: 823bcb90.con.fernarchive.online
-    mode: auto
-    path: /conv4/stream/77dd2aeeb94331fbff325bb48850392b
-- name: '🇩🇪 德国 | DEU #8'
-  password: Tg3RnK7Xp8B1
+  uuid: 54c268b2-10e4-4e5f-931d-71f3fae3ac26
+  ws-opts:
+    headers:
+      Host: d3h.ircloud.space
+    path: /up
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #7'
+  network: ws
   port: 443
-  server: 45.32.157.84
-  skip-cert-verify: true
-  sni: ash.d50f6225-23b4-3a7b-9f15-a0fb2fc16803.kailib.com
-  type: trojan
+  server: sienna.merlano.monster
+  servername: sienna.merlano.monster
+  tls: true
+  type: vless
   udp: true
-- name: DE_speednode_0004
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: sienna.merlano.monster
+    path: /api/de4/stream
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: glush.de5.v1
+  name: 🇩🇪 德国 | DEU 8
+  network: grpc
   port: 443
-  server: 213.109.163.119
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+- client-fingerprint: chrome
+  name: '🇩🇪 德国 | DEU #9'
+  network: ws
+  port: 443
+  server: spindle.filnex.baby
+  servername: elderglade.elvano.website
+  tls: true
+  type: vless
+  udp: true
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+  ws-opts:
+    headers:
+      Host: elderglade.elvano.website
+    path: /api/de5/stream
+- encryption: mlkem768x25519plus.native.0rtt.dRGjEZhhf9nhLeiLv-lJmVCXhJ70hXDQKXG96lIbOj4
+  http-opts:
+    headers:
+      Host:
+      - ajax.googleapis.com
+    method: GET
+    path:
+    - /
+  name: '🇩🇪 德国 | DEU #10'
+  network: http
+  port: 8880
+  server: swe4.mlbaz.ir
+  tls: false
+  type: vless
+  udp: true
+  uuid: 719b9ff5-1b25-47a1-8ff1-8d8109246c7c
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-service-name: ''
+  name: '🇩🇪 德国 | DEU #8'
+  network: grpc
+  port: 443
+  server: cobblestone.merlano.monster
+  servername: cobblestone.merlano.monster
+  tls: true
+  type: vless
+  uuid: 48289373-b721-437e-88bf-643d4ba37d5f
+- name: DE_speednode_0003
+  password: None
+  port: 443
+  server: 149.36.50.1
   skip-cert-verify: true
   tls: true
   type: http
